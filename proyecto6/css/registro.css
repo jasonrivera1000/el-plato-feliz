@@ -1,0 +1,44 @@
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+.registro-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 0;
+}
+.registro-box{
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+    padding: 22px;
+    border-radius: 8px;
+    width: 360px;
+}
+.registro-box h1{
+    margin: 0 0 12px 0;
+    font-size: 20px;
+    text-align: center;
+}
+.registro-box form{ display:flex; flex-direction:column; gap:10px; }
+.registro-box input[type="text"],
+.registro-box input[type="password"],
+.registro-box input[type="email"]{
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+.registro-box input[type="submit"]{
+    background: #198754;
+    color: #fff;
+    border: none;
+    padding: 10px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+}
+.registro-box input[type="submit"]:hover{ background:#126a3b; }
+
+.form-small{ font-size:13px; color:#666; text-align:center; margin-top:8px; }
